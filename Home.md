@@ -2,7 +2,7 @@ o Bendito Briefing
 
 Perguntas
 
-1. qual o nome da empresa? produtos para pesca Paulão
+1. qual o nome da empresa? produtos para pesca  do Paulão
 2. qual o segmento a empresa? venda de produtos para pescaria esportiva
 3. qual o público-alvo da empresa? qualquer tipo de pessoa que tem interesse em pesca 
 4. o projeto se refere a (1) site, (2) sistema ou (3)aplicativo? ou todos? terá seu próprio site 
